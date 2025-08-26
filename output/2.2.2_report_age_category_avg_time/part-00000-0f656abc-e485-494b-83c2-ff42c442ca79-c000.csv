@@ -1,0 +1,31 @@
+ageCategoryCode,ageCategoryTitle,averageFinishTime
+M20,Men: 20-29 years,4.935155
+M30,Men: 30-34 years,4.930804
+M35,Men 35-39 years,7.195647
+M40,Men 40-44 years,7.165429
+M45,Men 45-49 years,7.168578
+M50,Men 50-54 years,7.068627
+M55,Men 55-59 years,7.126696
+M60,Men 60-64 years,7.212003
+M65,Men 65-69 years,7.391769
+M70,Men 70-74 years,7.645028
+M75,Men 75-79 years,8.066672
+M80,Men 80-84 years,8.389109
+M85,Men 85-89 years,8.420000
+M90,Men 90-94 years,10.160000
+M95,Men 95 years and older,9.213333
+MU20,Men under 20 years,6.056923
+W20,Women: 20-29 years,5.330508
+W30,Women: 30-34 years,5.392197
+W35,Women: 35-39 years,7.570933
+W40,Women: 40-44 years,7.577980
+W45,Women: 45-49 years,7.652595
+W50,Women: 50-54 years,7.635148
+W55,Women: 55-59 years,7.666803
+W60,Women: 60-64 years,7.825706
+W65,Women: 65-69 years,7.991162
+W70,Women: 70-74 years,8.700954
+W75,Women: 75-79 years,9.175299
+W80,Women: 80-84 years,9.824706
+W95,Women: 95 years and older,6.500000
+WU20,Women under 20 years,5.415000
